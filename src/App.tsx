@@ -1,12 +1,13 @@
+import ClassComponent from "./components/ClassComponent.tsx";
 
 
 function App() {
-  const [count, setCount] = useState(0)
 
   return (
-    <>
+      <>
+        <ClassComponent/>
 
-    </>
+      </>
   )
 }
 
